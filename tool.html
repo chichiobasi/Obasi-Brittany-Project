@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <title>Dog Age and Food Calculator</title>
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="author" content="Brittany Obasi"/>
+    <meta name="description" content="A website to calculate the human years for Bailey and Rowan and their daily food portions" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header>
+    <h1>Dog Age and Food Calculators</h1>
+  </header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#biographies">Meet Bailey and Rowan</a>
+      <a href="tool.html">Calculators</a>
+    </nav>
+<main class="calculator-page">
+        <h2>Let's Do Some Doggy Math!</h2>
+
+<label for="dog">Choose a dog:</label>
+<select id="dog">
+    <option value="Bailey">Bailey</option>
+    <option value="Rowan">Rowan</option>
+</select>
+
+<div class="calculator-container">
+<section class="calculator">
+    <h3>Dog Age Calculator</h3>
+
+    <label for="age">Age in dog years:</label>
+    <input type="number" id="age" min="1" max="30">
+
+    <button id="ageButton" type="button">Calculate</button>
+
+    <div id="ageResults"></div>
+</section>
+
+<section class="calculator">
+    <h3>Daily Food Calculator</h3>
+    <label for="weight">Weight in pounds:</label>
+    <input type="number" id="weight" min="1">
+
+    <label for="portion">Cups per 10 pounds from food label:</label>
+    <input type="number" id="portion" min="0.01" step="any">
+
+    <button id="foodButton" type="button">Calculate</button>
+
+    <div id="foodResults"></div>
+</section>
+</div>
+
+</main>
+    <footer>
+    <p> &copy; 2026 Brittany Obasi. Made with &hearts; for Bailey and Rowan</p>
+  </footer>
+
+  </body>
+</html>
