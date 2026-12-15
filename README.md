@@ -1,3 +1,19 @@
+# Meet Bailey and Rowan
+
+Brittany Obasi
+
+## Website Theme
+
+I created this website to introduce my two dogs, Bailey and Rowan, to the class. I wanted their personalities to come through, so I wrote their biographies from their individual perspectives. I also included pictures, a video of them together and two interactive calculators.
+
+## Live Website
+
+https://chichiobasi.github.io/Obasi-Brittany-Project/
+
+## How to Use the Calculators
+
+Select either Bailey or Rowan from the dropdown menu, enter the information and click Calculate to determine their age in human years or daily food portions.
+
 ## HTML Requirements
 
 - H1: HTML skeleton and semantic layout (index.html, lines 1-22 and 103-109; tool.html, lines 1-21 and 56-62).
@@ -35,3 +51,24 @@
 - D4: Browser console testing during calculator use (script.js, lines 1-107).
 
 The script is linked using the defer attribute in tool.html, line 10.
+
+
+## Credits
+
+All photographs and videos of Bailey and Rowan are from my personal collection.
+
+MDN Web Docs was used as a reference for HTML, CSS and JavaScript.
+
+https://developer.mozilla.org/
+
+American Kennel Club was used for additional information about German Shepherds.
+
+https://www.akc.org/dog-breeds/german-shepherd-dog/
+
+ChatGPT was used for tutoring and troubleshooting portions of JavaScript.
+
+https://chatgpt.com/
+
+## Reflection
+
+One of the hardest problems I encountered was getting my navigation bar to remain stationary while scrolling through the website. I initially placed my navigation inside the header, which didn't allow me to use the sticky positioning. I resolved this by moving the navigation outside the header and setting the top position to zero. The MDN box model test helped me the most by helping me understand how margins, padding and borders affected the sizing and alignment of my images.
