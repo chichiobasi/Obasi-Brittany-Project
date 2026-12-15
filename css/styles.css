@@ -1,0 +1,208 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    background-color:#FAF5EB;
+    color:#493328;
+    margin:0;
+    font-family: 'Georgia', serif;
+    line-height: 1.5;
+}
+img{
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+main{
+    display:flex;
+    flex-direction:row;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+video{
+    width:500px;
+    max-width: 100%;
+    height: auto;
+    display:block;
+    margin: auto;
+}
+figure{
+    width: 100%;
+    margin: 10px auto;
+    max-width: 250px;
+    background-color:#CFDCC8;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.photo-gallery{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    min-width: 0px;
+   
+}
+.main-content{
+    flex: 3;
+    min-width: 0px;
+}
+.focus-bottom{
+    object-position: center bottom;
+
+}
+.focus-top{
+    object-position: center top;
+
+}
+figcaption{
+    font-size: 0.875rem;
+    color: #493328;
+    text-align: center;
+    margin-top: 5px;
+}
+h1, h2, h3{
+    color:#40563B;
+    text-align:center;
+}
+header{
+    text-align: center;
+}
+h1{
+    font-size: 2.5rem;
+    margin: 20px 0;
+}
+nav{
+    display:flex;
+    justify-content: space-evenly;
+    background-color: #40563B;
+    padding: 15px 0px;
+    position:sticky;
+    top: 0;
+    margin-bottom: 10px;
+}
+nav a{
+    color:#FAF5EB;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 1.125rem;
+}
+
+nav a:hover, nav a:focus{
+    background-color: #CFDCC8;
+    color: #493328;
+}
+summary {
+    text-align: center;
+    background-color: #CFDCC8;
+    color: #40563B;
+    font-size: 1.25rem;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+summary:hover, summary:focus {
+    background-color: #40563B;
+    color: #FAF5EB;
+}
+
+details {
+    margin: 15px 0;
+}
+details img{
+    background-color:#CFDCC8;
+    padding: 15px;
+    width: 350px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    max-width: 100%;
+}
+footer {
+    background-color: #40563B;
+    color: #FAF5EB;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.calculator {
+    background-color: #CFDCC8;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+.calculator-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #40563B;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin: 8px 0;
+}
+
+button {
+    background-color: #40563B;
+    color: #FAF5EB;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover, button:focus {
+    background-color: #493328;
+}
+
+.error {
+    color: #8B0000;
+    font-weight: bold;
+}
+
+.invalid {
+    border: 2px solid #8B0000;
+}
+.calculator-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+}
+
+#dog {
+    width: 250px;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #FFFDFA;
+    color: #493328;
+    font-family: Georgia, serif;
+    font-size: 1.125rem;
+    text-align: center;
+    cursor: pointer;
+    margin: 10px 0 20px;
+}
+
+.calculator-page > label {
+    font-weight: bold;
+    font-size: 1.125rem;
+}
